@@ -10,7 +10,7 @@ This project is part of my front-end development practice, using **HTML, Sass, J
 
 ## Live Demo
 
-[View the live project](https://neusgil.github.io/proyecto-spa-beauty/)
+[View the live project](https://neusgil.github.io/spa-beauty-project/)
 
 ## Technologies
 
